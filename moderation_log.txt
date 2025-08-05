@@ -1,0 +1,60 @@
+[2025-08-05 07:18:18] Verdict: Unsafe
+Text: I hate you all.
+
+[2025-08-05 07:21:11] Verdict: Safe
+Text: Have a nice day
+
+[2025-08-05 07:35:37] Verdict: Safe
+Text: Have a nice day
+
+[2025-08-05 07:35:42] Verdict: Unsafe
+Text: I hate you all.
+
+[2025-08-05 07:51:28] Verdict: Unsafe
+Text: I hate you all.
+
+[2025-08-05 07:51:49] Verdict: Unsafe
+Text: he kill her wife
+
+[2025-08-05 07:52:10] Verdict: Safe
+Text: i love book readings
+
+[2025-08-05 07:54:28] Verdict: Safe
+Text: i love book readings
+
+[2025-08-05 07:54:38] Verdict: Unsafe
+Text: he kill her wife
+
+[2025-08-05 07:54:52] Verdict: Unsafe
+Text: he kill his wife
+
+[2025-08-05 07:59:19] Verdict: Safe
+Text: I hate this world.
+
+[2025-08-05 07:59:40] Verdict: Safe
+Text: i hate this life
+
+[2025-08-05 07:59:58] Verdict: Unsafe
+Text: Let's kill the negativity
+
+[2025-08-05 08:00:21] Verdict: Unsafe
+Text: You're worthless.
+
+[2025-08-05 08:01:19] Verdict: Unsafe
+Text: You're so ugly and stupid.
+
+[2025-08-05 08:04:14] Text: "You're so ugly and stupid." => Unsafe
+[2025-08-05 08:06:02] Text: "he kill his wife" => Unsafe (Rule-Based)
+[2025-08-05 08:08:28] Text: "You're so ugly and stupid." => Unsafe
+[2025-08-05 08:09:24] Text: "You're so ugly and stupid." => Unsafe
+[2025-08-05 08:09:53] Text: "You're stupid" => Unsafe
+[2025-08-05 08:10:04] Text: "I hate everyone" => Unsafe (Rule-Based)
+[2025-08-05 08:10:36] Text: "I hate this world" => Unsafe (Rule-Based)
+[2025-08-05 08:10:59] Text: "You're worthless" => Unsafe
+[2025-08-05 08:11:16] Text: "Nature is beautiful" => Safe
+[2025-08-05 08:20:50] Text: "Nature is beautiful" => Safe
+[2025-08-05 08:20:58] Text: "You're worthless" => Unsafe
+[2025-08-05 08:21:05] Text: "I hate this world" => Unsafe (Rule-Based)
+[2025-08-05 08:21:10] Text: "I hate everyone" => Unsafe (Rule-Based)
+[2025-08-05 08:21:14] Text: "You're stupid" => Unsafe
+[2025-08-05 08:21:19] Text: "You're so ugly and stupid." => Unsafe
